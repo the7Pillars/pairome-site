@@ -72,13 +72,21 @@ dl{margin:32px 0 0}dl div{display:grid;grid-template-columns:250px 1fr;gap:4px 2
 dt{font-weight:800}dd{margin:0;color:var(--mute)}
 footer{background:var(--deep);color:#c4cfe8;padding:clamp(52px,7vw,88px) 0 36px;font-size:15px}footer h2{color:#fff}footer p{font-size:17px}footer a.mail{color:#fff}
 .legal{border-top:1px solid var(--line);margin-top:44px;padding-top:20px}.legal p{margin:0 0 8px;max-width:none;font-size:15px}
-@media(max-width:860px){nav{display:none}.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){.three,.steps,.demo{grid-template-columns:1fr}.demo svg{height:56px}.demo .h{display:none}.idk{grid-template-columns:1fr}.time li,dl div{grid-template-columns:1fr}.r{grid-template-columns:1fr;gap:4px}.t i{height:26px}.nums{grid-template-columns:1fr 1fr;align-items:start}.nums div:first-child{grid-column:1/-1}.nums span,.nums div:first-child span{min-height:0;max-width:none}thead{position:absolute;clip-path:inset(50%)}table,tbody,tr,td{display:block}tr{padding:16px 0;border-bottom:1px solid var(--rule)}td{padding:0 0 5px;border:0}td[data-l]:before{content:attr(data-l) ": ";color:var(--mute)}code{overflow-wrap:anywhere}}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.cases article{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:26px 24px}
+.cases .fig{font-weight:800;font-size:clamp(32px,3.5vw,42px);letter-spacing:-.03em;line-height:1;color:var(--blue);margin:14px 0 12px}
+.cases p{font-size:16px;margin:0 0 12px;color:var(--mute)}.cases .q{color:var(--ink);font-weight:600;font-size:18px;line-height:1.35}.cases a{color:var(--mute)}
+.uses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:32px}.uses div{border-top:1px solid var(--rule);padding:18px 0}.uses p{margin:0;color:var(--mute);font-size:17px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px 56px;margin-top:36px}.two p{color:var(--mute);margin:0}
+.even{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 44px;margin-top:36px}.even b{display:block;font-weight:800;font-size:clamp(38px,5vw,60px);line-height:1;letter-spacing:-.03em;color:var(--blue)}.dark .even b{color:#fff}.even span{display:block;margin-top:10px;font-size:16px;line-height:1.4;color:var(--mute)}.dark .even span{color:#c4cfe8}
+blockquote{margin:28px 0 0;font-weight:800;font-size:clamp(28px,4.4vw,54px);line-height:1.12;letter-spacing:-.028em;color:#fff;max-width:19em}
+@media(max-width:860px){.cases{grid-template-columns:1fr 1fr}nav{display:none}.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.cases,.uses,.two,.even,.three,.steps,.demo{grid-template-columns:1fr}.demo svg{height:56px}.demo .h{display:none}.idk{grid-template-columns:1fr}.time li,dl div{grid-template-columns:1fr}.r{grid-template-columns:1fr;gap:4px}.t i{height:26px}.nums{grid-template-columns:1fr 1fr;align-items:start}.nums div:first-child{grid-column:1/-1}.nums span,.nums div:first-child span{min-height:0;max-width:none}thead{position:absolute;clip-path:inset(50%)}table,tbody,tr,td{display:block}tr{padding:16px 0;border-bottom:1px solid var(--rule)}td{padding:0 0 5px;border:0}td[data-l]:before{content:attr(data-l) ": ";color:var(--mute)}code{overflow-wrap:anywhere}}
 @media(min-width:761px){.demo .v{display:none}}
 </style>
 </head>
 <body>
-<header class="bar"><div class="w"><div class="logo">PAIROME™</div><nav aria-label="Page"><a href="#results">Results</a><a href="#testing">Testing</a><a href="#security">Security</a></nav><a class="btn" href="mailto:info@pairome.com?subject=Pairome">Contact us</a></div></header>
+<header class="bar"><div class="w"><div class="logo">PAIROME™</div><nav aria-label="Page"><a href="#uses">Uses</a><a href="#results">Results</a><a href="#testing">Testing</a><a href="#origin">Origin</a><a href="#security">Security</a></nav><a class="btn" href="mailto:info@pairome.com?subject=Pairome">Contact us</a></div></header>
 <main>
 <div class="w">
 <h1>The Power of PAIROME™</h1>
@@ -103,6 +111,40 @@ footer{background:var(--deep);color:#c4cfe8;padding:clamp(52px,7vw,88px) 0 36px;
 <div class="idk"><b>“I don't know.”</b><p>When the evidence isn't in the data, Pairome is built to say so instead of guessing. A confident wrong answer counts against it in every test.</p></div>
 </div></section>
 
+<section class="card" id="uses"><div class="w">
+<h2>The answer is in there. Finding it is the hard part.</h2>
+<p>Pairome is designed for work where one missed record is expensive.</p>
+<div class="cases">
+<article><h3>Title and real estate</h3><p class="fig">$143,000</p><p class="q">Which liens exist on this property, under any owner's name?</p><p>Average cost of a title insurance claim for fraud or forgery.</p><p>Source: <a href="https://alta.org/news-and-publications/news/20240528-Average-Title-Insurance-Claim-Cost-for-Fraud-and-Forgery-is-143000">American Land Title Association, 2024</a></p></article>
+<article><h3>Insurance</h3><p class="fig">$279M</p><p class="q">Which of these claims lead back to the same people?</p><p>Billed to insurers in one alleged New York scheme. 36 people were charged, including 10 doctors and 3 lawyers.</p><p>Source: <a href="https://www.fbi.gov/newyork/press-releases/2012/manhattan-u.s.-attorney-announces-charges-against-36-individuals-for-participating-in-279-million-health-care-fraud-scheme">US Attorney and FBI, 2012</a></p></article>
+<article><h3>Banking and sanctions</h3><p class="fig">$425,600</p><p class="q">Is this the listed name, written another way?</p><p>Paid by one bank over 61 payments. Its screening tool sent only exact matches to review.</p><p>Source: <a href="https://ofac.treasury.gov/recent-actions/20200909">US Treasury, OFAC, 2020</a></p></article>
+<article><h3>Healthcare</h3><p class="fig">8–12%</p><p class="q">Are these two files the same patient?</p><p>Industry estimate of duplicate records in an average patient record system.</p><p>Source: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4832129">Patient-matching study, National Library of Medicine</a></p></article>
+<article><h3>Finance and payables</h3><p class="fig">0.8–2%</p><p class="q">Have we already paid this invoice, under another supplier name?</p><p>Share of yearly payments that are duplicate or wrong, from the best performers to the weakest.</p><p>Source: <a href="https://www.cfo.com/news/metric-of-the-month-detect-and-prevent-duplicate-or-erroneous-payments/">APQC, in CFO</a></p></article>
+<article><h3>Government and press</h3><p class="fig">79.9M</p><p class="q">Who was paid, when, and what happened next?</p><p>Federal election contribution records in one Pairome index, on a single laptop.</p><p>Source: Pairome testing, 2023-24 federal files</p></article>
+</div>
+<h3 style="margin-top:64px;font-size:26px">And wherever two lists don't agree</h3>
+<div class="uses">
+<div><h3>Supplier price lists</h3><p>Match a new price list to your own catalog, and catch the pack size that changed.</p></div>
+<div><h3>Procurement</h3><p>Connect a company name to its official registration, or learn that none was found.</p></div>
+<div><h3>Mergers and acquisitions</h3><p>See which customers, suppliers and products two companies share.</p></div>
+<div><h3>Customer data</h3><p>Bring one customer's many entries together before a migration.</p></div>
+<div><h3>Retail and e-commerce</h3><p>Recognize the same product across stores, sellers and descriptions.</p></div>
+<div><h3>Legal review</h3><p>Find the few documents that matter, and the current version of each.</p></div>
+<div><h3>Research</h3><p>Trace a paper, author or citation across databases that write them differently.</p></div>
+<div><h3>Music, books and media</h3><p>Link titles, editions and creators across catalogs.</p></div>
+</div>
+<p class="note">Unless marked as Pairome testing, figures describe the industry, not Pairome's results. Pairome supports a professional's decision and doesn't replace it.</p>
+</div></section>
+
+<section><div class="w">
+<h2>Needle or haystack?</h2>
+<div class="two">
+<div><h3>The needle: Pairome</h3><p>You need a few exact records, or one number, buried in data too large or too inconsistent to read. Names vary, versions pile up, and the answer sits across several tables.</p></div>
+<div><h3>The haystack: your AI</h3><p>You want meaning from all of it: why sales slowed, what the themes are, how to organize it. The AI has to read and judge everything.</p></div>
+</div>
+<p style="margin-top:32px"><b>Most real questions need both. Pairome finds the records. Your AI, or your team, explains them.</b></p>
+</div></section>
+
 <section class="dark" id="results"><div class="w">
 <h2>Same questions. Same error rate. Side by side.</h2>
 <p>An engine that can decline to answer must be compared fairly. Both systems are held to the same error rate, then correct answers are counted. The other system is a widely used open-source AI search stack.³</p>
@@ -124,6 +166,17 @@ footer{background:var(--deep);color:#c4cfe8;padding:clamp(52px,7vw,88px) 0 36px;
 <p class="note">Anyone can download these files from the Federal Election Commission.</p>
 </div></section>
 
+<section><div class="w">
+<h2>Thousands of company names, written every way</h2>
+<div class="even">
+<div><b>98.0%</b><span>right on 13,933 subcontractor names, matched against 20,055 companies</span></div>
+<div><b>98.8%</b><span>of companies missing from the list correctly reported as not there</span></div>
+<div><b>88.7%</b><span>right on 4,385 names as people typed them in federal grant files, against 182,285 organizations. The previous version scored 71.4%</span></div>
+</div>
+<div class="bars"><div><h3>Against Splink, a widely used open-source matching tool</h3><p class="cap" style="margin:0 0 12px">12,503 company names on realistic lists, share answered correctly⁴</p>
+<div class="r"><span>Pairome</span><div class="t"><i style="width:72.8%;background:#3366c8"></i><b>91.0%</b></div></div><div class="r"><span>Splink</span><div class="t"><i style="width:68.4%;background:#a9b7d0"></i><b>85.5%</b></div></div></div></div>
+</div></section>
+
 <section class="card" id="testing"><div class="w">
 <h2>How a sealed test works</h2>
 <ol class="steps">
@@ -138,18 +191,27 @@ footer{background:var(--deep);color:#c4cfe8;padding:clamp(52px,7vw,88px) 0 36px;
 <tbody>
 <tr><td>US election finance</td><td>The official 2023-24 federal files. The full contributor file, 79.9 million records, is indexed on a single laptop</td></tr>
 <tr><td>People</td><td>North Carolina voter records, in fresh draws of one million</td></tr>
+<tr><td>Companies</td><td>Federal subcontract and grant files</td></tr>
 <tr><td>Products</td><td>Cameras, computers, shoes, watches and general retail catalogs</td></tr>
 <tr><td>Culture and places</td><td>Books, e-books, music, films and restaurants</td></tr>
 <tr><td>Research</td><td>Academic papers and citations</td></tr>
 </tbody></table></div>
 </div></section>
 
-<section class="dark"><div class="w">
-<h2>The build</h2>
-<div class="nums n3">
-<div><b style="color:#fff">~29,000</b><span style="color:#c4cfe8">lines of proprietary code</span></div>
-<div><b style="color:#fff">560+</b><span style="color:#c4cfe8">scripts and modules</span></div>
-<div><b style="color:#fff">14</b><span style="color:#c4cfe8">databases tested: 13 public, 1 private</span></div>
+<section class="dark" id="origin"><div class="w">
+<h2>It started with DNA</h2>
+<blockquote>“Think about DNA. […] it has its own orientation within its own self.”</blockquote>
+<p class="cap">Nathan Moris, founder, in a late-night message to an AI assistant, 11 April 2026</p>
+<p style="margin-top:32px">DNA holds an immense amount of information, and a living cell still finds the exact passage it needs. Could data carry its own sense of direction in the same way? That question led to Pairome.</p>
+<ol class="time">
+<li><time datetime="2026-04-11">11 April 2026</time><div><h3>The concept</h3><p>Information that knows what it is and where it belongs, inspired by DNA.</p></div></li>
+<li class="key"><time datetime="2026-10-28">28 October 2026</time><div><h3>First prototype, first tests, and the name</h3><p>The first working prototype runs, and testing begins the same day. The project is named Pairome, and pairome.com is registered.</p></div></li>
+</ol>
+<h2 style="margin-top:clamp(52px,7vw,88px)">The build</h2>
+<div class="even">
+<div><b>~29,000</b><span>lines of proprietary code</span></div>
+<div><b>560+</b><span>scripts and modules</span></div>
+<div><b>14</b><span>databases in the core test program: 13 public, 1 private</span></div>
 </div>
 </div></section>
 
@@ -171,14 +233,6 @@ footer{background:var(--deep);color:#c4cfe8;padding:clamp(52px,7vw,88px) 0 36px;
 <div class="one"><strong>Robert J. Alvarez</strong><span>One person, with the source of each record.</span></div>
 </div>
 <p class="cap">Illustration with invented names.</p>
-<dl style="margin-top:64px">
-<div><dt>Title and real estate</dt><dd>Which liens exist on this property, under any owner's name?</dd></div>
-<div><dt>Insurance</dt><dd>Which of these claims lead back to the same people?</dd></div>
-<div><dt>Banking</dt><dd>Is this the listed name, spelled another way?</dd></div>
-<div><dt>Finance and purchasing</dt><dd>Which supplier records are really the same company?</dd></div>
-<div><dt>Government and press</dt><dd>Who was paid, when, and what happened next?</dd></div>
-</dl>
-<p style="margin-top:28px"><b>Pairome finds the records. Your AI, or your team, explains them.</b></p>
 </div></section>
 </main>
 <footer><div class="w">
@@ -190,7 +244,8 @@ footer{background:var(--deep);color:#c4cfe8;padding:clamp(52px,7vw,88px) 0 36px;
 <p>¹ Private database of 142 tables, sealed test on records the system had not seen. Single-step questions, with the right record among the top results.</p>
 <p>² Median over 860 questions on US election finance files for 2023-24.</p>
 <p>³ BM25 keyword search with the BAAI bge-m3 and bge-reranker-v2-m3 models. Its threshold was set using the answer key, in its favor. Pairome does not lead on every data set: it trailed on some product, voter and research-paper tests, and exceeded its own error limit on some product tests. These results compare accuracy at an equal error rate, not the total number of questions answered. Results on other data will vary.</p>
-<p>PAIROME™ is a trademark of The 7 Pillars System LLC. US trademark application 50289417, filed 26 December 2026.</p>
+<p>⁴ Company-name results count every question, including names correctly reported as not on the list. They use a different score from the equal-error comparisons above, so the two should not be compared. Splink was set up by our own team.</p>
+<p>PAIROME™ is a trademark of The 7 Pillars System LLC.</p>
 <p>Pairome is proprietary technology created by Nathan Moris. © 2026 The 7 Pillars System LLC. Published 26 December 2026.</p>
 </div></div></footer>
 <script>
