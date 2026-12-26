@@ -82,11 +82,13 @@ footer{background:var(--deep);color:#c4cfe8;padding:clamp(52px,7vw,88px) 0 36px;
 blockquote{margin:28px 0 0;font-weight:800;font-size:clamp(28px,4.4vw,54px);line-height:1.12;letter-spacing:-.028em;color:#fff;max-width:19em}
 @media(max-width:860px){.cases{grid-template-columns:1fr 1fr}nav{display:none}.steps{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.cases,.uses,.two,.even,.three,.steps,.demo{grid-template-columns:1fr}.demo svg{height:56px}.demo .h{display:none}.idk{grid-template-columns:1fr}.time li,dl div{grid-template-columns:1fr}.r{grid-template-columns:1fr;gap:4px}.t i{height:26px}.nums{grid-template-columns:1fr 1fr;align-items:start}.nums div:first-child{grid-column:1/-1}.nums span,.nums div:first-child span{min-height:0;max-width:none}thead{position:absolute;clip-path:inset(50%)}table,tbody,tr,td{display:block}tr{padding:16px 0;border-bottom:1px solid var(--rule)}td{padding:0 0 5px;border:0}td[data-l]:before{content:attr(data-l) ": ";color:var(--mute)}code{overflow-wrap:anywhere}}
+.ex{margin-top:44px}.ex b{color:var(--blue)}
+@media(max-width:760px){.ex thead{display:none}.ex tr{display:block;padding:14px 0;border-bottom:1px solid var(--rule)}.ex td{display:block;padding:0;border:0}}
 @media(min-width:761px){.demo .v{display:none}}
 </style>
 </head>
 <body>
-<header class="bar"><div class="w"><div class="logo">PAIROME™</div><nav aria-label="Page"><a href="#uses">Uses</a><a href="#results">Results</a><a href="#testing">Testing</a><a href="#origin">Origin</a><a href="#security">Security</a></nav><a class="btn" href="mailto:info@pairome.com?subject=Pairome">Contact us</a></div></header>
+<header class="bar"><div class="w"><div class="logo">PAIROME™</div><nav aria-label="Page"><a href="#uses">Uses</a><a href="#example">Example</a><a href="#results">Results</a><a href="#testing">Testing</a><a href="#origin">Origin</a><a href="#security">Security</a></nav><a class="btn" href="mailto:info@pairome.com?subject=Pairome">Contact us</a></div></header>
 <main>
 <div class="w">
 <h1>The Power of PAIROME™</h1>
@@ -134,6 +136,32 @@ blockquote{margin:28px 0 0;font-weight:800;font-size:clamp(28px,4.4vw,54px);line
 <div><h3>Music, books and media</h3><p>Link titles, editions and creators across catalogs.</p></div>
 </div>
 <p class="note">Unless marked as Pairome testing, figures describe the industry, not Pairome's results. Pairome supports a professional's decision and doesn't replace it.</p>
+</div></section>
+
+<section id="example"><div class="w">
+<h2>Five spellings. One person.</h2>
+<p>A buyer's lawyer asks one question: <b>what does Robert J. Alvarez owe that could attach to his house?</b> The answer sits in five files, and each one writes his name differently.</p>
+<div class="demo">
+<ul class="rows"><li>ALVAREZ, ROBERT J</li><li>Alvarez, R. J.</li><li>R. Alvares</li><li>Alvarez Robt. (Jr.)</li><li>Roberto J Álvarez</li></ul>
+<svg class="h" viewBox="0 0 160 270" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#3f66c0" stroke-width="2.5"><path d="M4 23C90 23 70 135 156 135"/><path d="M4 79C90 79 70 135 156 135"/><path d="M4 135H156"/><path d="M4 191C90 191 70 135 156 135"/><path d="M4 247C90 247 70 135 156 135"/></g></svg>
+<svg class="v" viewBox="0 0 100 56" aria-hidden="true"><path d="M50 6V46M41 37l9 10 9-10" fill="none" stroke="#3f66c0" stroke-width="3"/></svg>
+<div class="one"><strong>Robert J. Alvarez</strong><span>One person. Five records. Three debts the seller never mentioned, $64,270 in all.</span></div>
+</div>
+<table class="ex">
+<thead><tr><th>Name as written</th><th>Where it was</th><th>What it says</th></tr></thead>
+<tbody>
+<tr><td>ALVAREZ, ROBERT J</td><td>Property deed, 2009</td><td>Bought 14 Harbor Lane</td></tr>
+<tr><td>Alvarez, R. J.</td><td>Mortgage, 2009</td><td>Loan on 14 Harbor Lane, already disclosed</td></tr>
+<tr><td>R. Alvares</td><td>Contractor's lien, 2016</td><td><b>$18,400</b> unpaid, last name misspelled</td></tr>
+<tr><td>Alvarez Robt. (Jr.)</td><td>Court judgment, 2018</td><td><b>$42,750</b>, first name shortened</td></tr>
+<tr><td>Roberto J Álvarez</td><td>Tax notice, 2021</td><td><b>$3,120</b>, name in Spanish, with the accent</td></tr>
+</tbody></table>
+<div class="three">
+<div><h3>What an exact search returns</h3><p>Type the name as the deed writes it and you get the deed. The lien, the judgment and the tax notice stay hidden.</p></div>
+<div><h3>What has to stay out</h3><p>Roberta J. Alvarez, R. J. Alvarado, and another Robert J. Alvarez two counties away. Close names, different people.</p></div>
+<div><h3>What you can check</h3><p>Every record comes with its source, so a person can open it, read it and decide.</p></div>
+</div>
+<p class="cap" style="margin-top:32px">Illustration with invented people, records and amounts. It is not a test result.</p>
 </div></section>
 
 <section><div class="w">
@@ -224,16 +252,6 @@ blockquote{margin:28px 0 0;font-weight:800;font-size:clamp(28px,4.4vw,54px);line
 </div>
 </div></section>
 
-<section><div class="w">
-<h2>Five spellings. One person.</h2>
-<div class="demo">
-<ul class="rows"><li>ALVAREZ, ROBERT J</li><li>Alvarez, R. J.</li><li>R. Alvares</li><li>Alvarez Robt. (Jr.)</li><li>Roberto J Álvarez</li></ul>
-<svg class="h" viewBox="0 0 160 270" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#3f66c0" stroke-width="2.5"><path d="M4 23C90 23 70 135 156 135"/><path d="M4 79C90 79 70 135 156 135"/><path d="M4 135H156"/><path d="M4 191C90 191 70 135 156 135"/><path d="M4 247C90 247 70 135 156 135"/></g></svg>
-<svg class="v" viewBox="0 0 100 56" aria-hidden="true"><path d="M50 6V46M41 37l9 10 9-10" fill="none" stroke="#3f66c0" stroke-width="3"/></svg>
-<div class="one"><strong>Robert J. Alvarez</strong><span>One person, with the source of each record.</span></div>
-</div>
-<p class="cap">Illustration with invented names.</p>
-</div></section>
 </main>
 <footer><div class="w">
 <h2>What is hiding in your data?</h2>
