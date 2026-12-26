@@ -3,102 +3,166 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PAIROME™ | The exact answer in millions of messy records</title>
-<meta name="description" content="Pairome™ finds the exact answer in millions of messy records, in under a second, and says “I don't know” when the evidence isn't there.">
-<meta property="og:title" content="PAIROME™ finds the exact answer in a mountain of messy data">
-<meta property="og:description" content="Ten spellings. One answer. In under a second.">
+<title>PAIROME™ | Exact answers from very large, inconsistent data</title>
+<meta name="description" content="Pairome™ finds the exact answer in very large, inconsistent data, in under a second.">
+<meta property="og:title" content="The Power of PAIROME™">
+<meta property="og:description" content="The exact answer in very large, inconsistent data, in under a second.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pairome.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#03213b;--mute:#4f6276;--blue:#3f66c0;--rule:#d7e0f3;--card:#f4f7fe;--deep:#050c2b;--sky:#9db6f2}
+:root{--ink:#03213b;--mute:#4f6276;--blue:#3366c8;--row:#c5d2e9;--rule:#d7e0f3;--card:#f4f7fe;--deep:#050c2b;--sky:#9db6f2;--line:#26335f}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;color:var(--ink);background:#fff;font:18px/1.55 "Libre Franklin",-apple-system,"Segoe UI",Arial,sans-serif}
-.w{max-width:1080px;margin:0 auto;padding:0 max(20px,4vw)}
-.bar{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px}
-.logo{font-weight:800;font-size:22px;letter-spacing:-.01em}
-a.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:8px}
-a.btn:hover{background:#30529f}a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
-h1{font-weight:800;font-size:clamp(38px,6.6vw,76px);line-height:1.03;letter-spacing:-.03em;margin:clamp(20px,3vw,36px) 0 16px;max-width:13em;text-wrap:balance}
-.sub{font-size:clamp(19px,2.2vw,23px);line-height:1.45;max-width:34em;margin:0 0 28px;color:var(--mute)}
-.sub b{color:var(--ink)}
-.pic{background:var(--card)}
-.pic h2{margin-bottom:28px}
-.field{height:clamp(230px,27vw,330px);border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);overflow:hidden}
-.field svg{display:block;width:100%;height:100%;font:11px "Libre Franklin",Arial,sans-serif}
-.ring{animation:ring .9s ease-out both}
-@keyframes ring{from{opacity:0;stroke-width:9}to{opacity:1;stroke-width:2.5}}
+.w{max-width:1120px;margin:0 auto;padding:0 max(20px,4vw)}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--rule)}
+.bar .w{display:flex;align-items:center;gap:28px;padding-top:12px;padding-bottom:12px}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.01em;margin-right:auto}
+nav{display:flex;gap:24px}nav a{color:var(--ink);text-decoration:none;font-size:16px;font-weight:600}nav a:hover{color:var(--blue)}
+a.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:11px 20px;border-radius:6px;white-space:nowrap}
+a.btn:hover{background:#264f9f}a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+h1{font-weight:800;font-size:clamp(42px,8.2vw,100px);line-height:1;letter-spacing:-.035em;margin:clamp(36px,6vw,76px) 0 22px;text-wrap:balance}
+.sub{font-size:clamp(20px,2.7vw,30px);line-height:1.35;font-weight:600;max-width:27em;margin:0 0 clamp(32px,5vw,56px)}
+section{padding:clamp(52px,7.5vw,100px) 0}
+h2{font-weight:800;font-size:clamp(29px,4.3vw,50px);line-height:1.08;letter-spacing:-.028em;margin:0 0 18px;max-width:20em;text-wrap:balance}
+h3{font-size:20px;line-height:1.3;font-weight:800;margin:0 0 6px}
+p{max-width:64ch;margin:0 0 16px}
+.nums{display:grid;grid-template-columns:max-content repeat(3,1fr);gap:28px clamp(24px,3.4vw,44px);align-items:end}
+.nums b{display:block;font-weight:800;font-size:clamp(34px,3.7vw,44px);line-height:1;letter-spacing:-.03em;color:var(--blue);white-space:nowrap}
+.n3{grid-template-columns:repeat(3,max-content);margin-top:36px}.n3 span{max-width:270px}.nums div:first-child b{font-size:clamp(68px,8vw,96px)}.nums div:first-child span{max-width:270px}
+.nums span{display:block;margin-top:9px;font-size:16px;line-height:1.35;color:var(--mute);min-height:4.05em}
+.field{height:clamp(190px,21vw,250px);border-top:4px solid var(--ink);border-bottom:2px solid var(--rule);margin-top:clamp(32px,4.5vw,56px);overflow:hidden}
+.field svg{display:block;width:100%;height:100%}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 1s ease-out both}
+@keyframes ring{from{opacity:0;transform:scale(2.4)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.ring{animation:none}html{scroll-behavior:auto}}
-.bars{margin:32px 0 28px;display:grid;gap:22px}
-.bars div{display:grid;grid-template-columns:1fr 130px;align-items:center;column-gap:16px}
-.bars span{grid-column:1/-1;font-weight:600}
-.bars i{display:block;height:52px;background:var(--blue)}
-.bars b{font-size:clamp(28px,4vw,44px);line-height:1;font-weight:800;color:var(--blue)}
-.bars .o i{background:#a9b6cc}.bars .o b{color:var(--mute)}
-.demo{display:grid;grid-template-columns:1fr 160px 1fr;align-items:center}
+.cap,.note{font-size:15px;color:var(--mute);margin:14px 0 0;max-width:85ch}
+.dark{background:var(--deep);color:#eef2fb}.dark p,.dark .cap,.dark .note{color:#c4cfe8}
+.card{background:var(--card)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 44px;margin-top:36px}
+.three p{margin:0;color:var(--mute)}.dark .three p{color:#c4cfe8}
+.idk{border-top:1px solid var(--rule);margin-top:44px;padding-top:32px;display:grid;grid-template-columns:auto 1fr;gap:16px 48px;align-items:center}
+.idk b{font-weight:800;font-size:clamp(34px,5vw,58px);letter-spacing:-.03em;line-height:1;color:var(--blue)}.idk p{margin:0}
+.bars{margin:36px 0 0;display:grid;gap:34px}
+.bars h3{margin:0 0 4px}.bars .m{font-size:15px;color:#c4cfe8;margin:0 0 12px}
+.r{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:16px;margin-top:8px;font-size:16px}
+.t{display:flex;align-items:center;gap:14px}.t i{display:block;height:32px;background:#5b8cf0;flex:0 0 auto}.t b{font-size:24px;font-weight:800;line-height:1}
+.o .t i{background:#56648e}.o,.o .t b{color:#c4cfe8}
+.scroll{overflow-x:auto;margin-top:32px}
+table{border-collapse:collapse;width:100%;font-size:16px;font-variant-numeric:tabular-nums}
+th{text-align:left;font-weight:600;font-size:15px;color:var(--mute);padding:0 20px 10px 0;border-bottom:2px solid var(--ink);vertical-align:bottom}
+td{padding:14px 20px 14px 0;border-bottom:1px solid var(--rule);vertical-align:top}td:first-child{font-weight:600}
+.dark th{color:#c4cfe8;border-color:#fff}.dark td{border-color:var(--line)}
+.big{font-weight:800;font-size:21px;color:var(--blue);white-space:nowrap}.nb{white-space:nowrap}
+code{font:15px/1.4 ui-monospace,Menlo,Consolas,monospace}
+.steps{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px}
+.steps li{border-top:4px solid var(--blue);padding-top:14px;font-size:16px;color:var(--mute);line-height:1.45}.steps b{display:block;color:var(--ink);font-size:18px;margin-bottom:4px}
+.time{list-style:none;margin:40px 0 0;padding:0}
+.time li{display:grid;grid-template-columns:190px 1fr;gap:4px 36px;padding:20px 0;border-top:1px solid var(--line)}
+.time time{font-weight:800;font-size:20px;color:#fff}.time h3{color:#fff}.time p{margin:0;font-size:17px}
+.time .key time,.time .key h3{color:#8db0ff}
+.demo{display:grid;grid-template-columns:1fr 160px 1fr;align-items:center;margin-top:32px}
 .rows{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.rows li{background:#fff;border:1px solid var(--rule);border-radius:6px;padding:10px 14px;font-size:16px;font-variant-numeric:tabular-nums}
+.rows li{background:#fff;border:1px solid var(--rule);border-radius:6px;padding:10px 14px;font-size:16px}
 .demo svg{width:100%;height:270px;display:block}
-.one{background:var(--deep);color:#fff;border-radius:10px;padding:26px 28px}
-.one strong{display:block;font-size:26px;line-height:1.2;font-weight:800}
-.one span{color:var(--sky)}
-.cap{font-size:15px;color:var(--mute);margin:18px 0 0}
-section{padding:clamp(48px,7vw,88px) 0}
-h2{font-weight:800;font-size:clamp(28px,4vw,44px);line-height:1.1;letter-spacing:-.025em;margin:0 0 16px;text-wrap:balance}
-h3{font-size:20px;font-weight:800;margin:0 0 6px}
-p{max-width:62ch}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:32px}
-.three p{margin:0;color:var(--mute)}
-.dark{background:var(--deep);color:#eef2fb}
-.dark p{color:#c4cfe8}
-dd strong{color:var(--ink)}
-.dark .idk{font-weight:800;font-size:clamp(44px,8vw,96px);line-height:1;letter-spacing:-.035em;color:#fff;margin:0 0 20px;max-width:none}
-.nums{display:grid;grid-template-columns:max-content max-content max-content;gap:28px clamp(40px,7vw,96px);margin:36px 0 20px;align-items:end}
-.nums b{display:block;font-weight:800;font-size:clamp(48px,6vw,72px);line-height:1;letter-spacing:-.03em;color:var(--blue)}
-.nums div:first-child b{font-size:clamp(76px,9.5vw,120px)}
-.nums span{display:block;margin-top:8px;font-weight:600}
-.nums i{font-style:normal;font-weight:400;color:var(--mute)}
-dl{margin:28px 0 0}
-dl div{display:grid;grid-template-columns:250px 1fr;gap:4px 28px;padding:16px 0;border-top:1px solid var(--rule)}
+.one{background:var(--deep);color:#fff;border-radius:8px;padding:26px 28px}.one strong{display:block;font-size:26px;line-height:1.2;font-weight:800}.one span{color:var(--sky)}
+dl{margin:32px 0 0}dl div{display:grid;grid-template-columns:250px 1fr;gap:4px 28px;padding:16px 0;border-top:1px solid var(--rule)}
 dt{font-weight:800}dd{margin:0;color:var(--mute)}
-.uses{background:var(--card)}
-.note{font-size:15px;color:var(--mute);max-width:85ch}
-footer{background:var(--deep);color:#c4cfe8;padding:clamp(48px,6vw,76px) 0 36px;font-size:15px}
-footer h2{color:#fff}footer a.mail{color:#fff}
-footer .legal{border-top:1px solid #26335f;margin-top:44px;padding-top:20px}
-footer .legal p{margin:0 0 6px;max-width:none}
-@media(max-width:760px){.demo{grid-template-columns:1fr}.demo svg{height:56px}.demo .h{display:none}.three{grid-template-columns:1fr}.nums{grid-template-columns:1fr 1fr;gap:20px}.nums div:first-child{grid-column:1/-1}.nums b{font-size:40px}.bars div{grid-template-columns:1fr 92px}.bars i{height:40px}dl div{grid-template-columns:1fr}}
+footer{background:var(--deep);color:#c4cfe8;padding:clamp(52px,7vw,88px) 0 36px;font-size:15px}footer h2{color:#fff}footer p{font-size:17px}footer a.mail{color:#fff}
+.legal{border-top:1px solid var(--line);margin-top:44px;padding-top:20px}.legal p{margin:0 0 8px;max-width:none;font-size:15px}
+@media(max-width:860px){nav{display:none}.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.three,.steps,.demo{grid-template-columns:1fr}.demo svg{height:56px}.demo .h{display:none}.idk{grid-template-columns:1fr}.time li,dl div{grid-template-columns:1fr}.r{grid-template-columns:1fr;gap:4px}.t i{height:26px}.nums{grid-template-columns:1fr 1fr;align-items:start}.nums div:first-child{grid-column:1/-1}.nums span,.nums div:first-child span{min-height:0;max-width:none}thead{position:absolute;clip-path:inset(50%)}table,tbody,tr,td{display:block}tr{padding:16px 0;border-bottom:1px solid var(--rule)}td{padding:0 0 5px;border:0}td[data-l]:before{content:attr(data-l) ": ";color:var(--mute)}code{overflow-wrap:anywhere}}
 @media(min-width:761px){.demo .v{display:none}}
 </style>
 </head>
 <body>
-<header class="w bar"><div class="logo">PAIROME™</div><a class="btn" href="mailto:info@pairome.com?subject=Pairome">Contact us</a></header>
+<header class="bar"><div class="w"><div class="logo">PAIROME™</div><nav aria-label="Page"><a href="#results">Results</a><a href="#testing">Testing</a><a href="#security">Security</a></nav><a class="btn" href="mailto:info@pairome.com?subject=Pairome">Contact us</a></div></header>
 <main>
 <div class="w">
-<h1>The exact answer in a mountain of messy data</h1>
-<p class="sub">Pairome searches millions of records and returns the few that matter, <b>in under a second</b>, even when the same name is written ten different ways.</p>
-</div>
-<div class="field" id="field" role="img" aria-label="Thousands of names in small print, with three spellings of the same person ringed in blue"><svg id="fs" aria-hidden="true"></svg></div>
-<div class="w"><p class="cap">Illustration: one person, three spellings, hidden among millions of rows. All names are invented.</p>
+<h1>The Power of PAIROME™</h1>
+<p class="sub">Pairome finds the exact answer in very large, inconsistent data, in under a second.</p>
 <div class="nums">
-<div><b>98.4%</b><span>right the first time</span></div>
-<div><b>99/100</b><span>donor totals exact</span></div>
-<div><b>0.2 s</b><span>typical answer time</span></div>
+<div><b>98.6%</b><span>right record among its top results, on 643 questions over 1.28M records¹</span></div>
+<div><b>0.2 s</b><span>typical answer time, on 1.3M records²</span></div>
+<div><b>&gt;85M</b><span>public records tested, plus one private database</span></div>
+<div><b>&gt;30,000</b><span>public test questions, in more than 30 sets</span></div>
 </div>
-<p class="note">Measured on 1.3 million public US election finance records.¹</p></div>
+<div class="field" id="field" role="img" aria-label="Dense rows of data with three exact rows circled in blue"><svg id="fs" aria-hidden="true"></svg></div>
+<p class="cap">Illustration: 3 exact rows among millions.</p>
+</div>
 
 <section><div class="w">
 <h2>Search is literal. AI can't read millions of rows. Pairome fills the gap.</h2>
 <div class="three">
-<div><h3>Ten spellings, one match</h3><p>Typos, abbreviations and old names lead to the same record.</p></div>
-<div><h3>The right version</h3><p>It tells the current record from the outdated one, so you act on what is true now.</p></div>
-<div><h3>The whole trail</h3><p>It follows one record to the next across tables that were never built to connect.</p></div>
+<div><h3>One name, many spellings</h3><p>Typos, abbreviations, old names and trade names resolve to the same record.</p></div>
+<div><h3>The right version</h3><p>It separates the current record from the outdated one, so you act on what is true now.</p></div>
+<div><h3>The whole trail</h3><p>It follows one record to the next, across tables that were never built to connect.</p></div>
+</div>
+<div class="idk"><b>“I don't know.”</b><p>When the evidence isn't in the data, Pairome is built to say so instead of guessing. A confident wrong answer counts against it in every test.</p></div>
+</div></section>
+
+<section class="dark" id="results"><div class="w">
+<h2>Same questions. Same error rate. Side by side.</h2>
+<p>An engine that can decline to answer must be compared fairly. Both systems are held to the same error rate, then correct answers are counted. The other system is a widely used open-source AI search stack.³</p>
+<div class="bars">
+<div><h3>US election finance</h3><p class="m">1.3 million public records, 860 questions, 1.6% errors for both</p>
+<div class="r"><span>Pairome</span><div class="t"><i style="width:69.5%"></i><b>86.9%</b></div></div><div class="r o"><span>Open-source stack</span><div class="t"><i style="width:6.2%"></i><b>7.7%</b></div></div></div>
+<div><h3>Voter records with damaged names</h3><p class="m">1 million public records with deliberately introduced errors, 1,100 questions, 1.6% errors for both</p>
+<div class="r"><span>Pairome</span><div class="t"><i style="width:47.4%"></i><b>59.2%</b></div></div><div class="r o"><span>Open-source stack</span><div class="t"><i style="width:30.8%"></i><b>38.5%</b></div></div></div>
 </div>
 </div></section>
 
-<section class="pic"><div class="w">
+<section><div class="w">
+<h2>Official US election files, 1.3 million records</h2>
+<div class="nums n3">
+<div><b>98.4%</b><span>right the first time, on 580 questions with an answer in the data</span></div>
+<div><b>99 of 100</b><span>donor totals exact</span></div>
+<div><b>194 ms</b><span>median answer, against 1,500 for the open-source stack</span></div>
+</div>
+<p class="note">Anyone can download these files from the Federal Election Commission.</p>
+</div></section>
+
+<section class="card" id="testing"><div class="w">
+<h2>How a sealed test works</h2>
+<ol class="steps">
+<li><b>Register</b>The pass mark is written down before scoring.</li>
+<li><b>Seal</b>The answer keys are fingerprinted before any system runs.</li>
+<li><b>Fresh data</b>Results are scored on data that was not used to build the system.</li>
+<li><b>Score strictly</b>Ties never count as wins.</li>
+<li><b>Time stamp</b>Fingerprints go to a public time-stamping service.</li>
+</ol>
+<div class="scroll" style="margin-top:52px"><table>
+<thead><tr><th>Public data tested</th><th>What it covers</th></tr></thead>
+<tbody>
+<tr><td>US election finance</td><td>The official 2023-24 federal files. The full contributor file, 79.9 million records, is indexed on a single laptop</td></tr>
+<tr><td>People</td><td>North Carolina voter records, in fresh draws of one million</td></tr>
+<tr><td>Products</td><td>Cameras, computers, shoes, watches and general retail catalogs</td></tr>
+<tr><td>Culture and places</td><td>Books, e-books, music, films and restaurants</td></tr>
+<tr><td>Research</td><td>Academic papers and citations</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="dark"><div class="w">
+<h2>The build</h2>
+<div class="nums n3">
+<div><b style="color:#fff">~29,000</b><span style="color:#c4cfe8">lines of proprietary code</span></div>
+<div><b style="color:#fff">560+</b><span style="color:#c4cfe8">scripts and modules</span></div>
+<div><b style="color:#fff">14</b><span style="color:#c4cfe8">databases tested: 13 public, 1 private</span></div>
+</div>
+</div></section>
+
+<section class="card" id="security"><div class="w">
+<h2>Built and tested behind locked doors</h2>
+<div class="three">
+<div><h3>No internet</h3><p>Every experiment runs in a sealed sandbox with no network access, and no access to keys or other projects.</p></div>
+<div><h3>Attacked on purpose</h3><p>An internal review ran 14 planted break-in attempts against the sandbox. All were blocked.</p></div>
+<div><h3>Approval gate</h3><p>Results leave the sandbox only through an approval step. Approved models are fingerprinted and locked.</p></div>
+</div>
+</div></section>
+
+<section><div class="w">
 <h2>Five spellings. One person.</h2>
 <div class="demo">
 <ul class="rows"><li>ALVAREZ, ROBERT J</li><li>Alvarez, R. J.</li><li>R. Alvares</li><li>Alvarez Robt. (Jr.)</li><li>Roberto J Álvarez</li></ul>
@@ -107,33 +171,14 @@ footer .legal p{margin:0 0 6px;max-width:none}
 <div class="one"><strong>Robert J. Alvarez</strong><span>One person, with the source of each record.</span></div>
 </div>
 <p class="cap">Illustration with invented names.</p>
-</div></section>
-
-<section class="dark"><div class="w">
-<p class="idk">“I don't know.”</p>
-<p>A confident wrong answer can cost more than no answer. When the evidence isn't in your data, Pairome is built to say so. When it is, you see the source.</p>
-</div></section>
-
-<section><div class="w">
-<h2>Same questions. Same error rate. Not close.</h2>
-<p>On official US election finance files, both systems were held to 1.6% errors. This is the share of questions each answered correctly.²</p>
-<div class="bars">
-<div><span>Pairome</span><i style="width:86.9%"></i><b>86.9%</b></div>
-<div class="o"><span>Open-source AI search stack</span><i style="width:7.7%"></i><b>7.7%</b></div>
-</div>
-<p><strong>And on a second, private test:</strong> across 1.28 million records in 142 tables, the right record was among Pairome's top results 98.6% of the time.</p>
-</div></section>
-
-<section class="uses"><div class="w">
-<h2>One question, millions of places to hide</h2>
-<dl>
+<dl style="margin-top:64px">
 <div><dt>Title and real estate</dt><dd>Which liens exist on this property, under any owner's name?</dd></div>
 <div><dt>Insurance</dt><dd>Which of these claims lead back to the same people?</dd></div>
 <div><dt>Banking</dt><dd>Is this the listed name, spelled another way?</dd></div>
 <div><dt>Finance and purchasing</dt><dd>Which supplier records are really the same company?</dd></div>
 <div><dt>Government and press</dt><dd>Who was paid, when, and what happened next?</dd></div>
 </dl>
-<p><b>Pairome finds the records. Your AI, or your team, explains them.</b></p>
+<p style="margin-top:28px"><b>Pairome finds the records. Your AI, or your team, explains them.</b></p>
 </div></section>
 </main>
 <footer><div class="w">
@@ -142,32 +187,23 @@ footer .legal p{margin:0 0 6px;max-width:none}
 <p><a class="btn" href="mailto:info@pairome.com?subject=Pairome">Contact us</a></p>
 <p><a class="mail" href="mailto:info@pairome.com">info@pairome.com</a></p>
 <div class="legal">
-<p>¹ FEC 2023-24 files, 7 tables. First-time accuracy: 580 questions with an answer in the data. Totals: 100 questions. Time: median over 860 questions. Private test: 643 single-step questions. Results on other data will vary.</p>
-<p>² BM25 keyword search with the BAAI bge-m3 and bge-reranker-v2-m3 models, on the same 860 questions. 100 of them had no answer in the data.</p>
+<p>¹ Private database of 142 tables, sealed test on records the system had not seen. Single-step questions, with the right record among the top results.</p>
+<p>² Median over 860 questions on US election finance files for 2023-24.</p>
+<p>³ BM25 keyword search with the BAAI bge-m3 and bge-reranker-v2-m3 models. Its threshold was set using the answer key, in its favor. Pairome does not lead on every data set: it trailed on some product, voter and research-paper tests, and exceeded its own error limit on some product tests. These results compare accuracy at an equal error rate, not the total number of questions answered. Results on other data will vary.</p>
 <p>PAIROME™ is a trademark of The 7 Pillars System LLC. US trademark application 50289417, filed 26 December 2026.</p>
-<p>Created by Nathan Moris. © 2026 The 7 Pillars System LLC. Published 26 December 2026.</p>
+<p>Pairome is proprietary technology created by Nathan Moris. © 2026 The 7 Pillars System LLC. Published 26 December 2026.</p>
 </div></div></footer>
 <script>
 {
-const s=document.getElementById('fs');
-const F='Anna,Marcus,Priya,Daniel,Elena,Tomas,Grace,Omar,Julia,Henry,Mei,Carlos,Nora,Peter,Aisha,Victor,Lucy,Samuel,Irene,David,Rosa,Felix,Hannah,Louis,Clara,Ivan,Ruth,Paul,Diana,Martin'.split(',');
-const L='Bennett,Okafor,Lindqvist,Moreau,Castillo,Hughes,Tanaka,Novak,Rahman,Fischer,Delgado,Whitman,Petrov,Chandra,Sorensen,Marino,Kowalski,Hayes,Ibrahim,Larsen,Duarte,Prescott,Nakamura,Vance,Romero,Keller,Osborne,Silva,Brandt,Coleman'.split(',');
-const hits=['ALVAREZ, ROBERT J','R. Alvares','Alvarez Robt.'];
-let last=0;
+const s=document.getElementById('fs');let last=0;
 const draw=()=>{
   const W=s.clientWidth,H=s.clientHeight;if(!W||!H||W===last)return;last=W;
-  let seed=11;const n=k=>(seed=seed*16807%2147483647)%k;
-  const name=()=>{const f=F[n(30)],l=L[n(30)],k=n(5);return k==0?l.toUpperCase()+', '+f.toUpperCase():k==1?f[0]+'. '+l:k==2?l+', '+f:k==3?f+' '+l[0]+'. '+L[n(30)]:f+' '+l};
-  const cw=W<600?118:132,rh=15,cols=Math.ceil(W/cw),rows=Math.ceil(H/rh);
-  const at=W<600?[[.18,0],[.5,1],[.8,0]]:[[.24,.16],[.68,.47],[.38,.8]];
-  const pos=at.map(([y,x])=>[Math.floor(rows*y),W<600?x:Math.floor(cols*x)]);
-  let o='',top='';
-  for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
-    const x=c*cw+14,y=r*rh+12,i=pos.findIndex(p=>p[0]==r&&p[1]==c),t=name();
-    if(i<0){if(!pos.some(p=>Math.abs(p[0]-r)<=1&&(p[1]==c||p[1]+1==c)))o+=`<text x="${x}" y="${y}">${t}</text>`;}
-    else top+=`<rect class="ring" style="animation-delay:${.3+i*.35}s" x="${x-9}" y="${y-19}" width="${hits[i].length*8.6+26}" height="30" rx="15" fill="#fff" stroke="#3f66c0" stroke-width="2.5"/><text x="${x+4}" y="${y+1}" font-size="13" font-weight="800" fill="#3f66c0">${hits[i]}</text>`;
-  }
-  s.innerHTML=`<g fill="#a3b1cb">${o}</g>${top}`;
+  let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+  const gap=W<600?13:15,rows=Math.floor((H-10)/gap),hit=[[.3,.2],[.62,.52],[.22,.82]].map(([y,x])=>[Math.floor(rows*y)*gap+14,W*x]);
+  let o='';
+  for(let r=0;r<rows;r++){const y=r*gap+14;let x=0;while(x<W){const w=8+rnd()*(rnd()>.85?22:6);if(!hit.some(h=>Math.hypot(h[0]-y,h[1]-(x+w/2))<30))o+=`<rect x="${x.toFixed(1)}" y="${y-3}" width="${Math.min(w,W-x).toFixed(1)}" height="6" fill="#c5d2e9"/>`;x+=w+4;}}
+  hit.forEach(([y,x],i)=>{o+=`<g class="ring" style="animation-delay:${.3+i*.35}s"><circle cx="${x}" cy="${y}" r="24" fill="#fff" stroke="#3366c8" stroke-width="4"/><rect x="${x-13}" y="${y-3.5}" width="26" height="7" fill="#3366c8"/></g>`});
+  s.innerHTML=o;
 };
 new ResizeObserver(draw).observe(s);
 }
